@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tshepiso Mogajana | Mechanical Engineer</title>
+  <meta name="description" content="Portfolio of Tshepiso Mogajana, BEng Mechanical Engineering graduate from the University of Johannesburg. CFD, mechanical design and prototyping.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAND: navigation + intro -->
+  <div class="band">
+    <div class="wrap">
+      <header class="top">
+        <a class="name" href="#">Tshepiso Mogajana</a>
+        <nav>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <div class="hero">
+        <h1>Mechanical engineering graduate</h1>
+        <p class="lead">
+          Mechanical engineering graduate from the University of Johannesburg. I take designs from
+          concept to working prototype, run CFD analysis in ANSYS Fluent and do FEA in SolidWorks.
+        </p>
+        <div class="buttons">
+          <a class="btn solid" href="#projects">View my work</a>
+          <a class="btn" href="Tshepiso-Mogajana-CV.pdf">Download CV</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-title">
+          <h2>Selected projects</h2>
+          <span class="mono">02</span>
+        </div>
+        <p class="intro">Each project covers the problem, my approach and the outcome.</p>
+
+        <!-- Project 1 -->
+        <article class="project">
+          <div>
+            <h3>Greenhouse Ventilation Analysis (CFD)</h3>
+            <dl>
+              <dt>Role</dt><dd>CFD modelling and analysis</dd>
+              <dt>Year</dt><dd>2026</dd>
+              <dt>Tools</dt><dd>ANSYS, Fluent, Linux</dd>
+              <dt>Context</dt><dd>University of Johannesburg, building on a Masters research project</dd>
+            </dl>
+          </div>
+          <div>
+            <p class="summary">CFD simulation of airflow and temperature in the UJ greenhouse, validated against real sensor data.</p>
+            <h4>The problem</h4>
+            <p>A Masters research project was studying adverse growing conditions in the UJ greenhouse. I extended it by modelling the greenhouse computationally, using the project's previously collected IoT sensor data to define boundary conditions and to validate the model.</p>
+            <h4>Approach</h4>
+            <p>I built the greenhouse geometry in ANSYS DesignModeler and used Fluent to simulate airflow and temperature distribution across multiple vent configurations. Simulations ran up to 35 million cells on a Linux machine. To show the results did not depend on the mesh, I ran a Grid Convergence Index study across three mesh sizes and troubleshot non-monotonic convergence along the way.</p>
+            <h4>Outcome</h4>
+            <p>Presented the findings as a poster at SAIP 2026 at the University of the Western Cape, to both technical and to non-technical audiences. 
+              I am co-authoring a research manuscript, currently in preparation.</p>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project">
+          <div>
+            <h3>Educational 2-DOF Robotic Arm</h3>
+            <span class="tag mono">Mechanical design · Prototyping</span>
+            <dl>
+              <dt>Role</dt><dd>Mechanical design, build and documentation</dd>
+              <dt>Year</dt><dd>2026</dd>
+              <dt>Tools</dt><dd>CAD, FDM 3D printing (PLA), ESP32</dd>
+              <dt>Context</dt><dd>Design and Engineering Practice, University of Johannesburg</dd>
+            </dl>
+          </div>
+          <div>
+            <p class="summary">A planar 2-DOF (RR) robotic arm built as a CAPS-aligned teaching aid for Quintile 1&ndash;3 schools.</p>
+            <h4>The brief</h4>
+            <p>Design and build a teaching aid aligned to the CAPS curriculum for Quintile 1&ndash;3 schools, taking it from concept generation and selection through detailed design to a working prototype.</p>
+            <h4>Approach</h4>
+            <p>I did the design calculations myself: DH kinematics, static torque analysis, link mass estimation and servo selection with a safety margin, plus hand calculations of stress and deflection in the 3D-printed links. I produced the CAD models and detailed drawings, and manufactured the links by FDM 3D printing in PLA.</p>
+            <h4>Outcome</h4>
+            <p>A working prototype with an ESP32 controller, driven through a browser over local Wi-Fi. I worked with an electrical engineer on the electrical side and wrote the detailed design documentation.</p>
+            <div class="shots">
+              <div class="photo2"> <img src="images/assembly.png" alt="Assembled arm photo"></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="wrap">
+        <div class="section-title">
+          <h1>About me</h1>
+        </div>
+        <div class="about">
+          <div class="photo"><img src="images/profile.jpg" alt="Tshepiso Mogajana"></div>
+          <div>
+            <p>
+              Most people can tell you the moment they knew what they wanted to be. I can't as I walked into mechanical engineering without knowing what it was.
+               What I can tell you is that once I was in it, I never wanted out. Every project taught me that I enjoy the hard parts, from the problem that doesn't fit the textbook,
+                the simulation that disagrees with my assumptions to the design that has to work in the real world. That's what keeps me here and what I'd bring to any team.
+            </p>
+          </div>
+        </div>
+
+        <div class="facts">
+          <div>
+            <h3>Education</h3>
+            <ul>
+              <li>BEng Mechanical Engineering, University of Johannesburg, 2023&ndash;2026</li>
+              <li>Degree requirements completed November 2026, graduating 2027</li>
+              <li>12 distinctions, including Modelling 2A (90%) and the Final-year Project Investigation (86%)</li>
+              <li>UJENIUS Academic Top 1% award (2023)</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Skills</h3>
+            <ul>
+              <li>SolidWorks (modelling, drawings, FEA)</li>
+              <li>ANSYS Fluent (CFD)</li>
+              <li>FDM 3D printing (PLA), design for manufacture and assembly</li>
+              <li>ESP32 firmware (C++)</li>
+              <li>MATLAB, C, introductory Python, LaTeX</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Languages</h3>
+            <ul>
+              <li>Sepedi (home language)</li>
+              <li>English</li>
+              <li>Setswana</li>
+              <li>Sesotho</li>
+              <li>isiZulu</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2>Let's talk</h2>
+        <p>Seeking an opportunity to grow my skills with the aim of registering as a Candidate Engineer with ECSA. Willing to relocate anywhere within South Africa.</p>
+        <div class="buttons">
+          <a class="btn solid" href="mailto:tshepisojack16@gmail.com">tshepisojack16@gmail.com</a>
+          <a class="btn" href="https://www.linkedin.com/in/mogajanatshepiso">LinkedIn</a>
+          <a class="btn" href="https://github.com/TSHEPISOJACK49">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">&copy; 2026 Tshepiso Mogajana</div>
+  </footer>
+
+</body>
+</html>
